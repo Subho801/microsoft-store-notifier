@@ -1,7 +1,7 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-03T11:38:39.431Z",
-  "total_found": 5,
+  "updated_at": "2026-12-04T08:05:18.355Z",
+  "total_found": 4,
   "scan_complete": true,
   "games": [
     {
@@ -37,15 +37,6 @@
       "url": "https://apps.microsoft.com/detail/9mtf5qbd11g9",
       "image": "https://store-images.s-microsoft.com/image/apps.43313.13814223871949134.59e11ef2-28a4-446c-947c-14eade16b834.5090b2b4-d851-494f-92f9-ac52fa39ec60",
       "original_price": "$4.49",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
-      "id": "9pn7mrmvkzwh",
-      "title": "Sudoku-cat",
-      "url": "https://apps.microsoft.com/detail/9pn7mrmvkzwh",
-      "image": "https://store-images.s-microsoft.com/image/apps.15006.14353838151529410.70b37602-1234-4215-a004-b98884c5da3a.46dd9fc6-ddcd-42bc-83a6-ff71edec9602",
-      "original_price": "$2.39",
       "current_price": "FREE",
       "status": "free"
     }
