@@ -1,7 +1,7 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-18T05:20:40.506Z",
-  "total_found": 4,
+  "updated_at": "2026-12-18T11:28:34.677Z",
+  "total_found": 3,
   "scan_complete": true,
   "games": [
     {
@@ -18,15 +18,6 @@
       "title": "HappyMinesweeper",
       "url": "https://apps.microsoft.com/detail/9ncs89mq8p5n",
       "image": "https://store-images.s-microsoft.com/image/apps.23592.13562458785324569.2f67f8ce-9e44-4100-a086-8614e46d7b7e.6149cff4-9448-49cd-b1ed-469171ce7380",
-      "original_price": "$0.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
-      "id": "9pj1hz6pfdsj",
-      "title": "Aimlet",
-      "url": "https://apps.microsoft.com/detail/9pj1hz6pfdsj",
-      "image": "https://store-images.s-microsoft.com/image/apps.41435.14221050627823647.9834be74-2328-41fd-a54a-b210cb0d1fbf.720d6413-0958-4a42-9201-ccc495ea9737",
       "original_price": "$0.99",
       "current_price": "FREE",
       "status": "free"
