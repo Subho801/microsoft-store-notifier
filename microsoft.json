@@ -1,7 +1,7 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-22T22:07:30.108Z",
-  "total_found": 4,
+  "updated_at": "2026-12-23T02:41:01.647Z",
+  "total_found": 6,
   "scan_complete": true,
   "games": [
     {
@@ -19,6 +19,24 @@
       "url": "https://apps.microsoft.com/detail/9ncs89mq8p5n",
       "image": "https://store-images.s-microsoft.com/image/apps.23592.13562458785324569.2f67f8ce-9e44-4100-a086-8614e46d7b7e.6149cff4-9448-49cd-b1ed-469171ce7380",
       "original_price": "$0.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9p3s4rz54hkx",
+      "title": "Build Battle: Block Craft Wars",
+      "url": "https://apps.microsoft.com/detail/9p3s4rz54hkx",
+      "image": "https://store-images.s-microsoft.com/image/apps.29250.14532384686675009.7c4bc04d-af20-46df-becf-5909689245cb.ab855e04-6580-4132-9a03-3ab5ca198c9d",
+      "original_price": "$1.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9nz5gm7k8zqk",
+      "title": "Battle Royale: Hunger Games",
+      "url": "https://apps.microsoft.com/detail/9nz5gm7k8zqk",
+      "image": "https://store-images.s-microsoft.com/image/apps.34676.14487061305317934.3e5ef381-5dbd-4773-8f47-ccbd30d8f266.adf15895-f6ef-4a55-a2bc-13073de4ed8e",
+      "original_price": "$1.99",
       "current_price": "FREE",
       "status": "free"
     },
