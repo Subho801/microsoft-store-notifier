@@ -1,7 +1,7 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-23T09:57:36.212Z",
-  "total_found": 6,
+  "updated_at": "2026-12-23T17:30:08.577Z",
+  "total_found": 8,
   "scan_complete": true,
   "games": [
     {
@@ -55,6 +55,24 @@
       "url": "https://apps.microsoft.com/detail/9mtf5qbd11g9",
       "image": "https://store-images.s-microsoft.com/image/apps.43313.13814223871949134.59e11ef2-28a4-446c-947c-14eade16b834.5090b2b4-d851-494f-92f9-ac52fa39ec60",
       "original_price": "$4.49",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9nz1w12l455t",
+      "title": "Pinlody Midnight Gold",
+      "url": "https://apps.microsoft.com/detail/9nz1w12l455t",
+      "image": "https://store-images.s-microsoft.com/image/apps.5778.14484708441072548.951c074e-0021-4a60-a4a4-c285af37423b.76b9fd69-32e4-4b52-bbd4-0062bf588ba4",
+      "original_price": "$4.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9pf6dlqn2lqq",
+      "title": "Little World Railways",
+      "url": "https://apps.microsoft.com/detail/9pf6dlqn2lqq",
+      "image": "https://store-images.s-microsoft.com/image/apps.45025.14206454800691333.925ec5d5-7845-4418-af6f-f3cc6e82eb9f.e0fdf207-e8b2-478f-b738-03f326acaaec",
+      "original_price": "$8.39",
       "current_price": "FREE",
       "status": "free"
     }
