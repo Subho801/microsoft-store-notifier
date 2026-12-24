@@ -1,7 +1,7 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-23T17:30:08.577Z",
-  "total_found": 8,
+  "updated_at": "2026-12-24T03:28:17.888Z",
+  "total_found": 6,
   "scan_complete": true,
   "games": [
     {
@@ -19,15 +19,6 @@
       "url": "https://apps.microsoft.com/detail/9ncs89mq8p5n",
       "image": "https://store-images.s-microsoft.com/image/apps.23592.13562458785324569.2f67f8ce-9e44-4100-a086-8614e46d7b7e.6149cff4-9448-49cd-b1ed-469171ce7380",
       "original_price": "$0.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
-      "id": "9p3s4rz54hkx",
-      "title": "Build Battle: Block Craft Wars",
-      "url": "https://apps.microsoft.com/detail/9p3s4rz54hkx",
-      "image": "https://store-images.s-microsoft.com/image/apps.29250.14532384686675009.7c4bc04d-af20-46df-becf-5909689245cb.ab855e04-6580-4132-9a03-3ab5ca198c9d",
-      "original_price": "$1.99",
       "current_price": "FREE",
       "status": "free"
     },
@@ -64,15 +55,6 @@
       "url": "https://apps.microsoft.com/detail/9nz1w12l455t",
       "image": "https://store-images.s-microsoft.com/image/apps.5778.14484708441072548.951c074e-0021-4a60-a4a4-c285af37423b.76b9fd69-32e4-4b52-bbd4-0062bf588ba4",
       "original_price": "$4.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
-      "id": "9pf6dlqn2lqq",
-      "title": "Little World Railways",
-      "url": "https://apps.microsoft.com/detail/9pf6dlqn2lqq",
-      "image": "https://store-images.s-microsoft.com/image/apps.45025.14206454800691333.925ec5d5-7845-4418-af6f-f3cc6e82eb9f.e0fdf207-e8b2-478f-b738-03f326acaaec",
-      "original_price": "$8.39",
       "current_price": "FREE",
       "status": "free"
     }
