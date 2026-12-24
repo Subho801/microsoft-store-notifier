@@ -1,9 +1,18 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-24T19:10:15.278Z",
-  "total_found": 7,
+  "updated_at": "2026-12-24T23:45:32.384Z",
+  "total_found": 8,
   "scan_complete": true,
   "games": [
+    {
+      "id": "9nswrnhhr5n8",
+      "title": "BlindRun",
+      "url": "https://apps.microsoft.com/detail/9nswrnhhr5n8",
+      "image": "https://store-images.s-microsoft.com/image/apps.9938.14359428719660587.a8e2c451-e1be-4986-9674-8d93377cdc6f.47878f8a-988c-4a73-8c46-df1b845821ec",
+      "original_price": "$4.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
     {
       "id": "9p9hmlt279w4",
       "title": "TrayCade",
