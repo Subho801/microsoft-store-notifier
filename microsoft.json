@@ -1,18 +1,9 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-24T23:45:32.384Z",
+  "updated_at": "2026-12-25T06:06:17.620Z",
   "total_found": 8,
   "scan_complete": true,
   "games": [
-    {
-      "id": "9nswrnhhr5n8",
-      "title": "BlindRun",
-      "url": "https://apps.microsoft.com/detail/9nswrnhhr5n8",
-      "image": "https://store-images.s-microsoft.com/image/apps.9938.14359428719660587.a8e2c451-e1be-4986-9674-8d93377cdc6f.47878f8a-988c-4a73-8c46-df1b845821ec",
-      "original_price": "$4.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
     {
       "id": "9p9hmlt279w4",
       "title": "TrayCade",
@@ -73,6 +64,15 @@
       "url": "https://apps.microsoft.com/detail/9nz1w12l455t",
       "image": "https://store-images.s-microsoft.com/image/apps.5778.14484708441072548.951c074e-0021-4a60-a4a4-c285af37423b.76b9fd69-32e4-4b52-bbd4-0062bf588ba4",
       "original_price": "$4.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9nsl2cbcvr5c",
+      "title": "Bunnyhop by Oddbrd",
+      "url": "https://apps.microsoft.com/detail/9nsl2cbcvr5c",
+      "image": "https://store-images.s-microsoft.com/image/apps.28509.14361712024807354.1082371d-29bb-4c33-84ab-25c46100f839.bd8fb630-7673-4643-aa30-86358f0625b4",
+      "original_price": "$4.59",
       "current_price": "FREE",
       "status": "free"
     }
