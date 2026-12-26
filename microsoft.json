@@ -1,18 +1,9 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-26T00:24:19.952Z",
-  "total_found": 8,
+  "updated_at": "2026-12-26T05:59:09.462Z",
+  "total_found": 7,
   "scan_complete": true,
   "games": [
-    {
-      "id": "9p9hmlt279w4",
-      "title": "TrayCade",
-      "url": "https://apps.microsoft.com/detail/9p9hmlt279w4",
-      "image": "https://store-images.s-microsoft.com/image/apps.22949.14142584188732797.7d948c17-040f-4e81-96ca-8d58904c548c.75aa0d8c-5f8b-4039-a9d4-e8b8a20f24f4",
-      "original_price": "$6.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
     {
       "id": "9ncs89mq8p5n",
       "title": "HappyMinesweeper",
