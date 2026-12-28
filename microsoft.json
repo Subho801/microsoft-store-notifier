@@ -1,9 +1,18 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-28T08:17:13.721Z",
-  "total_found": 7,
+  "updated_at": "2026-12-28T19:14:18.409Z",
+  "total_found": 8,
   "scan_complete": true,
   "games": [
+    {
+      "id": "9pj9sxv42svt",
+      "title": "Egg Wars: Block Craft PvP",
+      "url": "https://apps.microsoft.com/detail/9pj9sxv42svt",
+      "image": "https://store-images.s-microsoft.com/image/apps.7248.14215364720475666.601fdb33-3d6a-490d-96ac-6e4616964dd2.4d1b2cd0-3435-4fe2-86b9-9aa4350b6798",
+      "original_price": "$1.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
     {
       "id": "9ncs89mq8p5n",
       "title": "HappyMinesweeper",
