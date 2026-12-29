@@ -1,9 +1,18 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-29T11:05:42.648Z",
-  "total_found": 9,
+  "updated_at": "2026-12-29T19:03:27.101Z",
+  "total_found": 12,
   "scan_complete": true,
   "games": [
+    {
+      "id": "9mzvh31zvmv4",
+      "title": "PlanetCraft: Block Craft Games",
+      "url": "https://apps.microsoft.com/detail/9mzvh31zvmv4",
+      "image": "https://store-images.s-microsoft.com/image/apps.36613.13863063026361755.b99b325f-e318-4389-a025-4226ebd12bbc.ae541ef8-41b8-4166-9fb0-4502ed7c3069",
+      "original_price": "$1.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
     {
       "id": "9pj9sxv42svt",
       "title": "Egg Wars: Block Craft PvP",
@@ -50,6 +59,15 @@
       "status": "free"
     },
     {
+      "id": "9mzsc0gf71bp",
+      "title": "Planks & Powder",
+      "url": "https://apps.microsoft.com/detail/9mzsc0gf71bp",
+      "image": "https://store-images.s-microsoft.com/image/apps.61297.13864533452724218.d0025a51-82c0-4af3-8f66-7f3c52101e1d.e76e6767-9ad6-41db-84dc-aec804a71a27",
+      "original_price": "$5.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
       "id": "9mtsgnmx1jsc",
       "title": "Territory Of Sin: The Ritual",
       "url": "https://apps.microsoft.com/detail/9mtsgnmx1jsc",
@@ -82,6 +100,15 @@
       "url": "https://apps.microsoft.com/detail/9nsl2cbcvr5c",
       "image": "https://store-images.s-microsoft.com/image/apps.28509.14361712024807354.1082371d-29bb-4c33-84ab-25c46100f839.bd8fb630-7673-4643-aa30-86358f0625b4",
       "original_price": "$4.59",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9p34k81br94t",
+      "title": "MetaReversi",
+      "url": "https://apps.microsoft.com/detail/9p34k81br94t",
+      "image": "https://store-images.s-microsoft.com/image/apps.13961.14544959109186202.d498f5c5-7a88-49a5-bacd-292efe88d9a9.2d7cd5a7-5723-4e8f-a9fc-eff0bf47369c",
+      "original_price": "$0.99",
       "current_price": "FREE",
       "status": "free"
     }
