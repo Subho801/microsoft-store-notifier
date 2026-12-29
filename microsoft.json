@@ -1,7 +1,7 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-28T19:14:18.409Z",
-  "total_found": 8,
+  "updated_at": "2026-12-29T02:37:32.771Z",
+  "total_found": 9,
   "scan_complete": true,
   "games": [
     {
@@ -64,6 +64,15 @@
       "url": "https://apps.microsoft.com/detail/9nz1w12l455t",
       "image": "https://store-images.s-microsoft.com/image/apps.5778.14484708441072548.951c074e-0021-4a60-a4a4-c285af37423b.76b9fd69-32e4-4b52-bbd4-0062bf588ba4",
       "original_price": "$4.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9pk3mph0sjjw",
+      "title": "BANANAN！",
+      "url": "https://apps.microsoft.com/detail/9pk3mph0sjjw",
+      "image": "https://store-images.s-microsoft.com/image/apps.2176.14274432209190716.ed803246-f590-44c3-ad20-7a7bd8465ed1.a07bbcf0-33d7-4bb8-8eca-5d69e97ce219",
+      "original_price": "$0.99",
       "current_price": "FREE",
       "status": "free"
     },
