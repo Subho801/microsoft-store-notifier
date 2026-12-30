@@ -1,7 +1,7 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-30T08:21:05.656Z",
-  "total_found": 10,
+  "updated_at": "2026-12-30T16:19:23.581Z",
+  "total_found": 12,
   "scan_complete": true,
   "games": [
     {
@@ -9,6 +9,15 @@
       "title": "PlanetCraft: Block Craft Games",
       "url": "https://apps.microsoft.com/detail/9mzvh31zvmv4",
       "image": "https://store-images.s-microsoft.com/image/apps.36613.13863063026361755.b99b325f-e318-4389-a025-4226ebd12bbc.ae541ef8-41b8-4166-9fb0-4502ed7c3069",
+      "original_price": "$1.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9pj9sxv42svt",
+      "title": "Egg Wars: Block Craft PvP",
+      "url": "https://apps.microsoft.com/detail/9pj9sxv42svt",
+      "image": "https://store-images.s-microsoft.com/image/apps.7248.14215364720475666.601fdb33-3d6a-490d-96ac-6e4616964dd2.4d1b2cd0-3435-4fe2-86b9-9aa4350b6798",
       "original_price": "$1.99",
       "current_price": "FREE",
       "status": "free"
@@ -50,20 +59,29 @@
       "status": "free"
     },
     {
-      "id": "9nz1w12l455t",
-      "title": "Pinlody Midnight Gold",
-      "url": "https://apps.microsoft.com/detail/9nz1w12l455t",
-      "image": "https://store-images.s-microsoft.com/image/apps.5778.14484708441072548.951c074e-0021-4a60-a4a4-c285af37423b.76b9fd69-32e4-4b52-bbd4-0062bf588ba4",
-      "original_price": "$4.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
       "id": "9mzsc0gf71bp",
       "title": "Planks & Powder",
       "url": "https://apps.microsoft.com/detail/9mzsc0gf71bp",
       "image": "https://store-images.s-microsoft.com/image/apps.61297.13864533452724218.d0025a51-82c0-4af3-8f66-7f3c52101e1d.e76e6767-9ad6-41db-84dc-aec804a71a27",
       "original_price": "$5.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9pk3mph0sjjw",
+      "title": "BANANAN！",
+      "url": "https://apps.microsoft.com/detail/9pk3mph0sjjw",
+      "image": "https://store-images.s-microsoft.com/image/apps.2176.14274432209190716.ed803246-f590-44c3-ad20-7a7bd8465ed1.a07bbcf0-33d7-4bb8-8eca-5d69e97ce219",
+      "original_price": "$0.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9nz1w12l455t",
+      "title": "Pinlody Midnight Gold",
+      "url": "https://apps.microsoft.com/detail/9nz1w12l455t",
+      "image": "https://store-images.s-microsoft.com/image/apps.5778.14484708441072548.951c074e-0021-4a60-a4a4-c285af37423b.76b9fd69-32e4-4b52-bbd4-0062bf588ba4",
+      "original_price": "$4.99",
       "current_price": "FREE",
       "status": "free"
     },
