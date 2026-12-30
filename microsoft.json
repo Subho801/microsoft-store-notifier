@@ -1,7 +1,7 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-30T00:35:03.892Z",
-  "total_found": 12,
+  "updated_at": "2026-12-30T08:21:05.656Z",
+  "total_found": 10,
   "scan_complete": true,
   "games": [
     {
@@ -14,10 +14,10 @@
       "status": "free"
     },
     {
-      "id": "9pj9sxv42svt",
-      "title": "Egg Wars: Block Craft PvP",
-      "url": "https://apps.microsoft.com/detail/9pj9sxv42svt",
-      "image": "https://store-images.s-microsoft.com/image/apps.7248.14215364720475666.601fdb33-3d6a-490d-96ac-6e4616964dd2.4d1b2cd0-3435-4fe2-86b9-9aa4350b6798",
+      "id": "9nz5gm7k8zqk",
+      "title": "Battle Royale: Hunger Games",
+      "url": "https://apps.microsoft.com/detail/9nz5gm7k8zqk",
+      "image": "https://store-images.s-microsoft.com/image/apps.34676.14487061305317934.3e5ef381-5dbd-4773-8f47-ccbd30d8f266.adf15895-f6ef-4a55-a2bc-13073de4ed8e",
       "original_price": "$1.99",
       "current_price": "FREE",
       "status": "free"
@@ -41,20 +41,20 @@
       "status": "free"
     },
     {
-      "id": "9nz5gm7k8zqk",
-      "title": "Battle Royale: Hunger Games",
-      "url": "https://apps.microsoft.com/detail/9nz5gm7k8zqk",
-      "image": "https://store-images.s-microsoft.com/image/apps.34676.14487061305317934.3e5ef381-5dbd-4773-8f47-ccbd30d8f266.adf15895-f6ef-4a55-a2bc-13073de4ed8e",
-      "original_price": "$1.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
       "id": "9mtf5qbd11g9",
       "title": "THE AFTER LIFE, (Nella Terra Dei Morti)",
       "url": "https://apps.microsoft.com/detail/9mtf5qbd11g9",
       "image": "https://store-images.s-microsoft.com/image/apps.43313.13814223871949134.59e11ef2-28a4-446c-947c-14eade16b834.5090b2b4-d851-494f-92f9-ac52fa39ec60",
       "original_price": "$4.49",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9nz1w12l455t",
+      "title": "Pinlody Midnight Gold",
+      "url": "https://apps.microsoft.com/detail/9nz1w12l455t",
+      "image": "https://store-images.s-microsoft.com/image/apps.5778.14484708441072548.951c074e-0021-4a60-a4a4-c285af37423b.76b9fd69-32e4-4b52-bbd4-0062bf588ba4",
+      "original_price": "$4.99",
       "current_price": "FREE",
       "status": "free"
     },
@@ -73,24 +73,6 @@
       "url": "https://apps.microsoft.com/detail/9mtsgnmx1jsc",
       "image": "https://store-images.s-microsoft.com/image/apps.38406.13802378745609364.aa502a2c-b887-4447-a0c6-f64c1b537757.9824e2a4-0a11-4196-bada-b3b9244a0a2b",
       "original_price": "$1.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
-      "id": "9nz1w12l455t",
-      "title": "Pinlody Midnight Gold",
-      "url": "https://apps.microsoft.com/detail/9nz1w12l455t",
-      "image": "https://store-images.s-microsoft.com/image/apps.5778.14484708441072548.951c074e-0021-4a60-a4a4-c285af37423b.76b9fd69-32e4-4b52-bbd4-0062bf588ba4",
-      "original_price": "$4.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
-      "id": "9pk3mph0sjjw",
-      "title": "BANANAN！",
-      "url": "https://apps.microsoft.com/detail/9pk3mph0sjjw",
-      "image": "https://store-images.s-microsoft.com/image/apps.2176.14274432209190716.ed803246-f590-44c3-ad20-7a7bd8465ed1.a07bbcf0-33d7-4bb8-8eca-5d69e97ce219",
-      "original_price": "$0.99",
       "current_price": "FREE",
       "status": "free"
     },
