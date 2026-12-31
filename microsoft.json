@@ -1,9 +1,18 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-31T02:37:05.533Z",
-  "total_found": 11,
+  "updated_at": "2026-12-31T10:54:15.632Z",
+  "total_found": 13,
   "scan_complete": true,
   "games": [
+    {
+      "id": "9nswrnhhr5n8",
+      "title": "BlindRun",
+      "url": "https://apps.microsoft.com/detail/9nswrnhhr5n8",
+      "image": "https://store-images.s-microsoft.com/image/apps.9938.14359428719660587.a8e2c451-e1be-4986-9674-8d93377cdc6f.47878f8a-988c-4a73-8c46-df1b845821ec",
+      "original_price": "$4.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
     {
       "id": "9mzvh31zvmv4",
       "title": "PlanetCraft: Block Craft Games",
@@ -41,6 +50,15 @@
       "status": "free"
     },
     {
+      "id": "9ncs89mq8p5n",
+      "title": "HappyMinesweeper",
+      "url": "https://apps.microsoft.com/detail/9ncs89mq8p5n",
+      "image": "https://store-images.s-microsoft.com/image/apps.23592.13562458785324569.2f67f8ce-9e44-4100-a086-8614e46d7b7e.6149cff4-9448-49cd-b1ed-469171ce7380",
+      "original_price": "$0.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
       "id": "9mtf5qbd11g9",
       "title": "THE AFTER LIFE, (Nella Terra Dei Morti)",
       "url": "https://apps.microsoft.com/detail/9mtf5qbd11g9",
@@ -50,20 +68,20 @@
       "status": "free"
     },
     {
-      "id": "9mzsc0gf71bp",
-      "title": "Planks & Powder",
-      "url": "https://apps.microsoft.com/detail/9mzsc0gf71bp",
-      "image": "https://store-images.s-microsoft.com/image/apps.61297.13864533452724218.d0025a51-82c0-4af3-8f66-7f3c52101e1d.e76e6767-9ad6-41db-84dc-aec804a71a27",
-      "original_price": "$5.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
       "id": "9pk3mph0sjjw",
       "title": "BANANAN！",
       "url": "https://apps.microsoft.com/detail/9pk3mph0sjjw",
       "image": "https://store-images.s-microsoft.com/image/apps.2176.14274432209190716.ed803246-f590-44c3-ad20-7a7bd8465ed1.a07bbcf0-33d7-4bb8-8eca-5d69e97ce219",
       "original_price": "$0.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9mzsc0gf71bp",
+      "title": "Planks & Powder",
+      "url": "https://apps.microsoft.com/detail/9mzsc0gf71bp",
+      "image": "https://store-images.s-microsoft.com/image/apps.61297.13864533452724218.d0025a51-82c0-4af3-8f66-7f3c52101e1d.e76e6767-9ad6-41db-84dc-aec804a71a27",
+      "original_price": "$5.99",
       "current_price": "FREE",
       "status": "free"
     },
