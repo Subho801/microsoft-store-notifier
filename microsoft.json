@@ -1,6 +1,6 @@
 {
   "source": "Microsoft Store",
-  "updated_at": "2026-12-31T18:56:14.151Z",
+  "updated_at": "2027-01-01T00:26:27.653Z",
   "total_found": 13,
   "scan_complete": true,
   "games": [
@@ -68,20 +68,20 @@
       "status": "free"
     },
     {
-      "id": "9mzsc0gf71bp",
-      "title": "Planks & Powder",
-      "url": "https://apps.microsoft.com/detail/9mzsc0gf71bp",
-      "image": "https://store-images.s-microsoft.com/image/apps.61297.13864533452724218.d0025a51-82c0-4af3-8f66-7f3c52101e1d.e76e6767-9ad6-41db-84dc-aec804a71a27",
-      "original_price": "$5.99",
-      "current_price": "FREE",
-      "status": "free"
-    },
-    {
       "id": "9pk3mph0sjjw",
       "title": "BANANAN！",
       "url": "https://apps.microsoft.com/detail/9pk3mph0sjjw",
       "image": "https://store-images.s-microsoft.com/image/apps.2176.14274432209190716.ed803246-f590-44c3-ad20-7a7bd8465ed1.a07bbcf0-33d7-4bb8-8eca-5d69e97ce219",
       "original_price": "$0.99",
+      "current_price": "FREE",
+      "status": "free"
+    },
+    {
+      "id": "9mzsc0gf71bp",
+      "title": "Planks & Powder",
+      "url": "https://apps.microsoft.com/detail/9mzsc0gf71bp",
+      "image": "https://store-images.s-microsoft.com/image/apps.61297.13864533452724218.d0025a51-82c0-4af3-8f66-7f3c52101e1d.e76e6767-9ad6-41db-84dc-aec804a71a27",
+      "original_price": "$5.99",
       "current_price": "FREE",
       "status": "free"
     },
